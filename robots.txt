@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xi4454100-boop.github.io/spire-field-notes-cn/sitemap.xml

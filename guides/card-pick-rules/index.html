@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/spire-field-notes-cn/assets/index-BySBFmeI.css" data-rsc-css-href="/spire-field-notes-cn/assets/index-BySBFmeI.css" data-precedence="vite-rsc/importer-resources"/><title>选牌原则：什么时候拿，什么时候跳过｜杀戮尖塔 2 攻略｜塔研所</title><meta name="description" content="用当前缺口、战斗时长和抽到概率判断卡牌，而不是只看评级。"/><meta property="og:title" content="塔研所｜杀戮尖塔 2 Early Access 中文攻略"/><meta property="og:description" content="每一次选牌，都有理由。13 篇注明分支与版本的实战攻略。"/><meta property="og:image" content="https://xi4454100-boop.github.io/spire-field-notes-cn/labs-og.png"/><meta property="og:image:width" content="1672"/><meta property="og:image:height" content="941"/><meta property="og:image:alt" content="塔研所版本攻略视觉"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="塔研所｜杀戮尖塔 2 Early Access 中文攻略"/><meta name="twitter:description" content="每一次选牌，都有理由。13 篇注明分支与版本的实战攻略。"/><meta name="twitter:image" content="https://xi4454100-boop.github.io/spire-field-notes-cn/labs-og.png"/><link rel="shortcut icon" href="https://xi4454100-boop.github.io/spire-field-notes-cn/og.png"/><link rel="icon" href="https://xi4454100-boop.github.io/spire-field-notes-cn/og.png"/><link rel="canonical" href="https://xi4454100-boop.github.io/spire-field-notes-cn/guides/card-pick-rules"/><meta name="theme-color" content="#f5f2e9"/>
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-ff2310f5.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-875ccdd4.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-52306abf.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-44745446.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-ff2310f5.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-875ccdd4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-52306abf.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.__font_geist_0tvmz3h { font-family: 'Geist', sans-serif; }
+
+.__variable_geist_0tvmz3h { --font-geist-sans: 'Geist', sans-serif; }
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-44745446.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/spire-field-notes-cn/assets/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.__font_geist_mono_1diim1n { font-family: 'Geist Mono', sans-serif; }
+
+.__variable_geist_mono_1diim1n { --font-geist-mono: 'Geist Mono', sans-serif; }
+</style>
+</head><body class="__variable_geist_0tvmz3h __variable_geist_mono_1diim1n"><div class="spire-scope"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"选牌原则：什么时候拿，什么时候跳过","description":"用当前缺口、战斗时长和抽到概率判断卡牌，而不是只看评级。","datePublished":"2026-07-19","dateModified":"2026-07-19","inLanguage":"zh-CN","author":{"@type":"Organization","name":"塔研所"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"塔研所","item":"/spire-field-notes-cn/"},{"@type":"ListItem","position":2,"name":"新手","item":"/spire-field-notes-cn/#guides"},{"@type":"ListItem","position":3,"name":"通用选牌原则"}]}</script><header class="spire-header spire-article-header"><a href="/spire-field-notes-cn/" class="spire-brand"><span>塔</span><div><strong>塔研所</strong><small>SPIRE FIELD NOTES</small></div></a><nav><a href="/spire-field-notes-cn/#characters">角色</a><a href="/spire-field-notes-cn/#guides">攻略库</a></nav><div class="spire-patch-pill"><i></i> Beta v0.109.0</div></header><main class="spire-article-page"><div class="spire-breadcrumb"><a href="/spire-field-notes-cn/">首页</a><span>/</span><a href="/spire-field-notes-cn/#guides">新手</a><span>/</span><b>通用选牌原则</b></div><article><header class="spire-article-hero amber"><div class="spire-article-label"><span>新手</span><small>全角色</small></div><h1>选牌原则：什么时候拿，什么时候跳过</h1><p>用当前缺口、战斗时长和抽到概率判断卡牌，而不是只看评级。</p><div><span>测试分支：Beta v0.109.0（2026.07.16）</span><span>更新：2026.07.19</span><span>阅读：<!-- -->6 分钟</span></div></header><div class="spire-article-body"><aside class="spire-article-index"><strong>本页内容</strong><a href="#summary">30 秒结论</a><a href="#example">实战复盘</a><a href="#core">构筑骨架</a><a href="#section-0">四问选牌法</a><a href="#section-1">为什么少拿牌</a><a href="#section-2">高进阶变化</a></aside><div class="spire-article-content"><section class="spire-quick-summary" id="summary"><span>30 秒结论</span><p>先问这张牌能否解决下一段路线的问题，再问它是否属于理想构筑。跳过是一种主动选择，卡组越薄越容易稳定抽到关键牌。</p></section><section class="spire-example" id="example"><span class="spire-content-kicker">PLAY-BY-PLAY</span><h2>实战复盘：<!-- -->三选一实测：只有 1 个闪电球来源时别急着拿球位</h2><p class="spire-example-lead">故障机器人第一幕第 4 层。卡组只有初始牌，下一条路线有一只精英，奖励出现 Cold Snap、Capacitor 与跳过。</p><figure class="spire-battle-shot" aria-label="原创战局示意图：三选一实测：只有 1 个闪电球来源时别急着拿球位"><div class="spire-battle-topbar"><span><b>ENERGY</b>选 1 项</span><span><b>ENEMY INTENT</b>下一节点：普通战 → 精英</span></div><div class="spire-battle-stage"><div class="spire-combatant spire-player"><i>你</i><strong>先读意图</strong><small>再决定牌序</small></div><div class="spire-turn-arrow"><span>回合演算</span>→</div><div class="spire-combatant spire-enemy"><i>敌</i><strong>下一节点：普通战 → 精英</strong><small>本回合行动</small></div></div><div class="spire-card-hand"><article class="spire-example-card blue"><div><b>1</b><span>攻击</span></div><strong>Cold Snap</strong><p>造成 6 点伤害并生成 1 个冰霜球。</p></article><article class="spire-example-card blue"><div><b>能力</b><span>能力</span></div><strong>Capacitor</strong><p>增加球位，但当前缺少能把球位填满的产球牌。</p></article><article class="spire-example-card neutral"><div><b>0</b><span>选择</span></div><strong>跳过</strong><p>保持牌组厚度，不为标签协同强拿低即时收益。</p></article></div><figcaption>原创战局示意图 · 按本文示例数字重绘 · 非游戏截图</figcaption></figure><div class="spire-replay-steps"><article><b>01</b><div><strong>看下一战</strong><p>精英前缺的是即时伤害和持续格挡。</p><span>结算：<!-- -->Cold Snap 同时补两个缺口。</span></div></article><article><b>02</b><div><strong>检查前置</strong><p>Capacitor 需要更多产球牌才有收益。</p><span>结算：<!-- -->当前抽到时很可能只是一张慢速能力。</span></div></article><article><b>03</b><div><strong>作出选择</strong><p>本例拿 Cold Snap。</p><span>结算：<!-- -->不是因为评级，而是它立即改善下一段路线。</span></div></article></div><div class="spire-example-outcome"><b>最终结果</b><p>选择 Cold Snap：6 点即时伤害加冰霜被动，价值在下一只精英前就能兑现。</p></div><p class="spire-example-note">说明：<!-- -->若卡组已有大量产球但球位不足，Capacitor 的优先级会反过来；选牌必须读取当前卡组。</p></section><section id="core"><span class="spire-content-kicker">BUILD CHECKLIST</span><h2>核心清单与常见陷阱</h2><div class="spire-check-grid"><div><strong>优先确认</strong><p>＋ <!-- -->补当前缺口</p><p>＋ <!-- -->匹配预期战斗长度</p><p>＋ <!-- -->控制费用曲线</p><p>＋ <!-- -->提高关键牌出现概率</p></div><div><strong>避免踩坑</strong><p>－ <!-- -->按稀有度拿牌</p><p>－ <!-- -->按固定评级无脑选择</p><p>－ <!-- -->为尚未出现的遗物提前下注</p><p>－ <!-- -->忽略费用和抽牌结构</p></div></div></section><section id="section-0"><span class="spire-content-kicker">0<!-- -->1<!-- --> / FIELD NOTE</span><h2>四问选牌法</h2><p>这张牌解决什么敌人？现在卡组缺伤害、防御、群攻还是抽牌？它需要哪些前置组件？抽到它时能否付得起费用？四个问题中若没有明确答案，跳过往往更好。</p></section><section id="section-1"><span class="spire-content-kicker">0<!-- -->2<!-- --> / FIELD NOTE</span><h2>为什么少拿牌</h2><p>少拿牌不是追求最小数字，而是提高抽到强牌的稳定性。如果一张通用牌能补关键缺口，即使卡组会变厚也值得；反之，标签相关但效率一般的牌只会稀释核心。</p></section><section id="section-2"><span class="spire-content-kicker">0<!-- -->3<!-- --> / FIELD NOTE</span><h2>高进阶变化</h2><p>高进阶要更重视短期生存，因此一些最终会被替换的过渡牌仍值得拿。判断基准从理想终局变为下一只精英与下一位 Boss。</p></section><div class="spire-version-notice"><b>分支与版本提醒</b><p>游戏仍处于 Early Access。请先在游戏内核对分支与版本号；若卡牌文字与本文不同，以游戏内当前文本为准。</p></div></div></div></article><section class="spire-related"><div class="spire-section-title"><span>KEEP CLIMBING</span><h2>接着看</h2></div><div><a href="/spire-field-notes-cn/guides/beginner-first-win"><span>新手<!-- --> · <!-- -->全角色</span><h3>新手第一胜路线</h3><p>先学会少拿牌、稳定防御和判断精英，再追求华丽组合。</p><b>打开攻略 ↗</b></a><a href="/spire-field-notes-cn/guides/act-one-bosses"><span>战斗<!-- --> · <!-- -->全角色</span><h3>第一幕双地图对策</h3><p>先确认本局进入繁茂地带还是下层码头，再按地图的敌人与 Boss 池调整伤害、防御和药水。</p><b>打开攻略 ↗</b></a><a href="/spire-field-notes-cn/guides/relic-priority"><span>新手<!-- --> · <!-- -->全角色</span><h3>遗物选择原则</h3><p>能量、抽牌、启动和防御遗物各有条件，没有脱离卡组的固定神级。</p><b>打开攻略 ↗</b></a></div></section></main><footer class="spire-footer"><a href="/spire-field-notes-cn/" class="spire-brand"><span>塔</span><div><strong>塔研所</strong><small>Early Access 攻略</small></div></a><p>独立制作的非官方中文攻略站。攻略结论需结合实际分支、卡组与路线判断。</p><div><a href="/spire-field-notes-cn/#guides">全部攻略</a><a href="/spire-field-notes-cn/">返回首页</a></div></footer></div></body></html>
